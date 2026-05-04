@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <i class="fab fa-spotify"></i>
+                <span>Spotify</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="active"><i class="fas fa-home"></i> Home</a>
+                <a href="#"><i class="fas fa-search"></i> Search</a>
+                <a href="#"><i class="fas fa-book-open"></i> Your Library</a>
+            </div>
+            <div class="nav-links playlists">
+                <p class="playlist-header">PLAYLISTS</p>
+                <a href="#"><i class="fas fa-plus-square"></i> Create Playlist</a>
+                <a href="#"><i class="fas fa-heart"></i> Liked Songs</a>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <header class="topbar">
+                <div class="nav-arrows">
+                    <button><i class="fas fa-chevron-left"></i></button>
+                    <button><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="user-profile">
+                    <button class="upgrade-btn">Explore Premium</button>
+                    <div class="profile-icon"><i class="fas fa-user"></i></div>
+                </div>
+            </header>
+
+            <div class="playlist-view">
+                <h2>Good evening</h2>
+                
+                <div class="cards-container">
+                    <!-- Song 1 -->
+                    <div class="card" onclick="playSong(0)">
+                        <img src="" id="card-img-0" alt="Cover">
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                        <h4>Adi Jivunnu</h4>
+                        <p>MassWala</p>
+                    </div>
+                    <!-- Song 2 -->
+                    <div class="card" onclick="playSong(1)">
+                        <img src="" id="card-img-1" alt="Cover">
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                        <h4>Ennoda Laila</h4>
+                        <p>MassWala</p>
+                    </div>
+                    <!-- Song 3 -->
+                    <div class="card" onclick="playSong(2)">
+                        <img src="" id="card-img-2" alt="Cover">
+                        <div class="play-btn"><i class="fas fa-play"></i></div>
+                        <h4>Travelling Soldier</h4>
+                        <p>MassWala</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Playbar -->
+    <div class="playbar">
+        <div class="song-info">
+            <img src="" id="playbar-img" alt="Cover">
+            <div class="details">
+                <h4 id="playbar-title">Song Title</h4>
+                <p id="playbar-artist">Artist</p>
+            </div>
+            <i class="far fa-heart"></i>
+        </div>
+
+        <div class="player-controls">
+            <div class="control-buttons">
+                <i class="fas fa-random"></i>
+                <i class="fas fa-step-backward" onclick="prevSong()"></i>
+                <div class="play-pause" onclick="togglePlayPause()">
+                    <i class="fas fa-play" id="play-pause-icon"></i>
+                </div>
+                <i class="fas fa-step-forward" onclick="nextSong()"></i>
+                <i class="fas fa-sync-alt"></i>
+            </div>
+            <div class="progress-container">
+                <span id="current-time">0:00</span>
+                <input type="range" id="progress-bar" value="0" min="0" max="100">
+                <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <div class="volume-controls">
+            <i class="fas fa-microphone"></i>
+            <i class="fas fa-bars"></i>
+            <i class="fas fa-desktop"></i>
+            <i class="fas fa-volume-up"></i>
+            <input type="range" id="volume-bar" value="100" min="0" max="100">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
